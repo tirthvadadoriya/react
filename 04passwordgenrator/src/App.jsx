@@ -36,7 +36,7 @@ function App() {
 
   return (
     <div className='flex  justify-center items-center flex-col gap-4'>
-      <div className='flex flex-col justify-center items-center inline-block h-auto w-fit-con bg-gray-700 mt-4 p-5
+      <div className='flex flex-col justify-center items-center h-auto w-fit-con bg-gray-700 mt-4 p-5
       rounded-4xl text-lg text-white '>
         <div >
           <input type="text" value={password} readOnly className='w-94 border-4 border-black 'ref={passRef} />
